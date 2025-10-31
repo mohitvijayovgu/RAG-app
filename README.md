@@ -326,11 +326,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Adarsh Pandey**
+**Mohit Vijay**
 
-- GitHub: [@Adarshpandey2003](https://github.com/Adarshpandey2003)
-- LinkedIn: [Connect with me](https://linkedin.com/in/your-profile)
-- Email: adarshpandey.200304@gmail.com
+- GitHub: https://github.com/mohitvijayovgu/RAG-app
+- LinkedIn: www.linkedin.com/in/mohit-vijay-31b065201
+- Email: mv.sit.me@gmail.com
 
 ## 🗺️ Roadmap
 
